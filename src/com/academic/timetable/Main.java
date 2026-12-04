@@ -1,7 +1,15 @@
+/** 
+ * Creates a timetable system to generate course-venue-professor timetable sheets complete with  *exportable files (as excel and PDF)
+ 
+ @author Oduniyi Chelsea Oluwasijibomi
+ @version 1.0
+*/
+
+
 package com.academic.timetable;
 
-import javax.swing.*;
-import java.awt.*;
+import com.academic.timetable.ui.MainFrame;
+import javax.swing.SwingUtilities;
 
 public class Main {
 
@@ -9,26 +17,8 @@ public class Main {
 
         SwingUtilities.invokeLater(() -> {
 
-            JFrame frame = new JFrame(
-                "Academic Timetable System"
-            );
-
-            frame.setSize(900, 600);
-
-            frame.setDefaultCloseOperation(
-                JFrame.EXIT_ON_CLOSE
-            );
-
-            frame.setLocationRelativeTo(null);
-
-            JLabel welcome = new JLabel(
-                "Welcome to the Academic Timetable System!",
-                SwingConstants.CENTER
-            );
-
-            frame.add(welcome, BorderLayout.CENTER);
-
-            frame.setVisible(true);
+            MainFrame window = new MainFrame();
+			window.setVisible(true);
 
         });
     }
